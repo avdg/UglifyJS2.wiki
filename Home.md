@@ -1,3 +1,3 @@
  Welcome to the UglifyJS2 wiki!
 
-* [Frequent Asked Questions](faq)
+* [test262 5.1 progress status](test262-5.1)
