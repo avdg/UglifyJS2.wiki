@@ -1,0 +1,1 @@
+- Throw UglifyJS through http://jscc.info/
