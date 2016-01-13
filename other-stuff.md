@@ -9,3 +9,6 @@
   - Proof (as of https://github.com/avdg/avdg.github.com/tree/c5919797ce936cba92a8a05959f539f2c472964f) http://browsershots.org/http://avdg.github.io/badJS2.html
 * Opportunity to drop do...while loop when condition is guaranteed to be false
 * Source maps exceptions filter are done using arrays instead of hash tables (https://github.com/mishoo/UglifyJS2/blob/fe4e9f9d97dcc6594a8fc49e04630aa619ff1866/lib/scope.js#L358 - no benchmarks yet)
+
+## ES 6
+* Arrow functions don't have their own arguments/this in their scope
