@@ -2,6 +2,7 @@
 
 ## Documentation / research
 * [How parsing code should look like](https://dl.dropboxusercontent.com/u/8529206/UglifyJS/Code%20parsing.png)
+* [Parser](parser)
 
 ## Progress
 * [Test262 5.1 progress status](test262-5.1)
