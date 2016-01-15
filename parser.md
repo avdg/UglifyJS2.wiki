@@ -9,8 +9,10 @@ Main file structure parser.js:
 
 Parsing a file
 
->                   +--------+     +-----------+
-> Parser request => | Parser | <=> | Tokenizer |
->                   +--------+     +-----------+
->                        ||
->           output <======/
+```
+                   +--------+     +-----------+
+ Parser request => | Parser | <=> | Tokenizer |
+                   +--------+     +-----------+
+                        ||
+           output <======/
+```
