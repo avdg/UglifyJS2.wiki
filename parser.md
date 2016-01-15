@@ -1,4 +1,4 @@
-Main file structure parser.js:
+### Main file structure parser.js
 
 >* | definitions and is_* functions
 >* | number parser
@@ -7,7 +7,7 @@ Main file structure parser.js:
 >* | parser definitions
 >* * parser
 
-Parsing a file
+### Parsing a file
 
 ```
                    +--------+     +-----------+
@@ -16,3 +16,7 @@ Parsing a file
                         ||
            output <======/
 ```
+
+### Responsibilities
+
+(Needs further research/documentation)
