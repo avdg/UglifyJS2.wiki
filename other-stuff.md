@@ -1,6 +1,9 @@
 ## TODO
 - Throw UglifyJS through http://jscc.info/
 
+## Bugs
+- https://github.com/mishoo/UglifyJS2/issues/664
+
 ## Possible optimizations
 > Note: These tasks are pretty small but are not being worked on as other stuff have more priority. The only work being done is all about collecting information.
 
