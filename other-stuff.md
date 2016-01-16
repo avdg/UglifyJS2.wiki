@@ -10,5 +10,9 @@
 * Opportunity to drop do...while loop when condition is guaranteed to be false
 * Source maps exceptions filter are done using arrays instead of hash tables (https://github.com/mishoo/UglifyJS2/blob/fe4e9f9d97dcc6594a8fc49e04630aa619ff1866/lib/scope.js#L358 - no benchmarks yet)
 
+## Possible improvements
+* Add Uglify.minify to --self builds https://github.com/mishoo/UglifyJS2/issues/67
+* Convert const to var to support older (especially ie) browsers https://github.com/mishoo/UglifyJS2/issues/133
+
 ## ES 6
 * Arrow functions don't have their own arguments/this in their scope (see AST_Lambda.prototype.init_scope_vars definition in libs/scope.js)
