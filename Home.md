@@ -5,6 +5,6 @@
 * [Parser](parser)
 
 ## Progress
+* [Goals](goals)
 * [Test262 5.1 progress status](test262-5.1)
-
 * [Other stuff](other-stuff)
