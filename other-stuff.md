@@ -18,4 +18,4 @@
 * Arrow functions don't have their own arguments/this in their scope (see AST_Lambda.prototype.init_scope_vars definition in libs/scope.js)
 
 ## Grunt-contrib-uglify
-* Still needs to investigate how to improve compatibility between uglify and grunt-contrib-uglify to reduce code duplication
+* Still need to be investigated how to improve compatibility between uglify and grunt-contrib-uglify to reduce code duplication
