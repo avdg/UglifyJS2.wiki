@@ -1,0 +1,3 @@
+- Make uglify easy to use, fast and reliable
+- Expose bugs in such a way they are easy to fix (and capture any progress)
+- Add metrics to increase insight in the current status of uglify, also to reduce bugs and decrease unawareness of certain issues
