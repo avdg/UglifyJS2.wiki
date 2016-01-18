@@ -26,3 +26,6 @@
 
 ## Grunt-contrib-uglify
 * Still need to be investigated how to improve compatibility between uglify and grunt-contrib-uglify (and other tools) to reduce code duplication
+
+## Issues that can be closed
+- https://github.com/mishoo/UglifyJS2/issues/705
