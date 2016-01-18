@@ -30,3 +30,6 @@
 ## Issues that can be closed
 - https://github.com/mishoo/UglifyJS2/issues/705
 - https://github.com/mishoo/UglifyJS2/issues/465 (after solving some communication problems)
+
+## Issues that might be closed
+- https://github.com/gruntjs/grunt-contrib-uglify/issues/213
