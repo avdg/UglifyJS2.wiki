@@ -5,7 +5,7 @@
 * [Parser](parser)
 
 ## Procedures
-# [Test262 logging](test262-procedures)
+* [Test262 logging](test262-procedures)
 
 ## Progress
 * [Goals](goals)
