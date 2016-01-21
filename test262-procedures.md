@@ -9,8 +9,8 @@
 * Make sure the latest changes are pulled and merged (with `ff-only` to prevent branch-offs)
 
 ## Run checklist
-- Run `.\tools\packaging\test262.py --command "node <pathTo>\UglifyJS2\tools\ecmaTester.js" [add some words as filter (like 'language')]` and store logs
-- Run `.\tools\packaging\test262.py --command "node" [add some words as filter (like 'language')]` and store logs for checking results
+- Run `.\tools\packaging\test262.py --command "node <pathTo>\UglifyJS2\tools\ecmaTester.js" [add some words as filter (like 'language')]` and store logs using the `logname=FILE` option
+- Run `.\tools\packaging\test262.py --command "node" [add some words as filter (like 'language')]` and store logs for checking results using the `logname=FILE` option
 
 ## Logging checklist
 - Log node version, repository checkout hashes. Create readme like https://gist.github.com/avdg/7edb7f3238a29d78746d#file-readme-md.
