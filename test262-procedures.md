@@ -17,7 +17,8 @@
 - Add logs. They might be edited to exclude full path as we mostly should only care about relative paths.
 - Log errors.
 
-# Automized design (Work in progress - results may vary)
+# Automized design
+(Work in progress - results may vary)
 
 ```
 testRunner (logging)
