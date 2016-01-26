@@ -7,6 +7,7 @@
 
 ## Procedures
 * [Test262 logging](test262-procedures)
+* [Implementing features](implementing-features)
 
 ## Progress
 * [Goals](goals)
