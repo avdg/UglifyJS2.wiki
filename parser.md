@@ -7,6 +7,8 @@
 >* | parser definitions
 >* * parser
 
+Note that parser definition have access to state S, which can be altered by calling by functions like next(), forward(), start_token(), token(), skip_line_comment(), skip_multiline_comment(). When the parser initiates, the state is set by calling next() once.
+
 ### Parsing a file
 
 ```
