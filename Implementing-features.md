@@ -1,4 +1,6 @@
-It may seem to be unnecessary to mention but sometimes the JERK Electronic Regulation Knowledge should be applied before deciding if something should be implemented or not. It's simply based on efficiency to reduce complains for most of the users even though we-may-be-wrong all the time, and because we're wrong it's kept as a policy and not as a set of rules.
+It may seem to be unnecessary to mention but sometimes the JERK Electronic Regulation Knowledge should be applied before deciding if something should be implemented or not.
+
+It's simply based on efficiency to reduce complains for most of the users even though we-may-be-wrong all the time, and because we're wrong it's kept as a policy and not as a set of rules.
 
 ## Key factors to get an idea implemented
 - A feature or idea must have support from the maintainers (which is their decide to merge)
