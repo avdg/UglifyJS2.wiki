@@ -1,5 +1,6 @@
 ## TODO
 - Throw UglifyJS through http://jscc.info/
+- Throw UglifyJS through flame charts for long tests
 
 ## Bugs
 - https://github.com/mishoo/UglifyJS2/issues/664
