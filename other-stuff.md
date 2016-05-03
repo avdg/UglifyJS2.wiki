@@ -7,6 +7,7 @@
 - https://github.com/mishoo/UglifyJS2/issues/664
 - comments option in output.js might not support 2nd parameter for functions (that passes type of comment)
   * Also see https://github.com/gruntjs/grunt-contrib-uglify/issues/384
+- https://github.com/mishoo/UglifyJS2/issues/1065 Printing code isn't state mutable free. Doing multiple prints may cause undefined behavior
 
 ## Possible optimizations
 > Note: These tasks are pretty small but are not being worked on as other stuff have more priority. The only work being done is all about collecting information.
