@@ -13,4 +13,5 @@
 ## Progress
 * [Goals](goals)
 * [Test262 5.1 progress status](test262-5.1)
+* [Test262 6 progress status](test262-6)
 * [Other stuff](other-stuff)
