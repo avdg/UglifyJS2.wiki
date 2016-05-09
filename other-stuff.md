@@ -16,6 +16,7 @@
 * Opportunities to omit semicolon after do...while statement
   - Browser test cases http://avdg.github.io/badJS2.html and http://avdg.github.io/badJS2.html
   - Proof (as of https://github.com/avdg/avdg.github.com/tree/c5919797ce936cba92a8a05959f539f2c472964f) http://browsershots.org/http://avdg.github.io/badJS2.html
+  - Watch for `continue` and `break` statements though
 * Opportunity to drop do...while loop when condition is guaranteed to be false
 * Source maps exceptions filter are done using arrays instead of hash tables (https://github.com/mishoo/UglifyJS2/blob/fe4e9f9d97dcc6594a8fc49e04630aa619ff1866/lib/scope.js#L358 - no benchmarks yet)
 * https://github.com/mishoo/UglifyJS2/issues/511 has some nice test cases to try out
