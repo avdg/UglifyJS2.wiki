@@ -2,6 +2,7 @@
 - Cost indexing (in all its meanings, especially recursion)
 - Throw UglifyJS through http://jscc.info/
 - Throw UglifyJS through flame charts for long tests
+- Have bench suits for known hard problems
 
 ## Bugs
 - https://github.com/mishoo/UglifyJS2/issues/664
