@@ -2,7 +2,6 @@
 
 ## Procedures
 * [Test262 logging](test262-procedures)
-* [Implementing features](implementing-features)
 
 ## Documentation / research
 * [How parsing code may look like (argument sensitive?)](https://dl.dropboxusercontent.com/u/8529206/UglifyJS/Code%20parsing.png)
