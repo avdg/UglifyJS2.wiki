@@ -11,7 +11,7 @@ Extra tools are on [this repo](https://github.com/avdg/UglifyJSMonitor).
 * Make sure the repos are checked out on the right branch
 * Make sure the latest changes are pulled and merged (with `--ff-only` to prevent branch-offs)
 
-## Run checklist
+## Run checklist (edit: commands outdated)
 - Run `.\tools\packaging\test262.py --command "node <pathTo>\UglifyJS2\tools\ecmaTester.js" [add some words as filter (like 'language')]` and store logs using the `logname=FILE` option
 - Run `.\tools\packaging\test262.py --command "node" [add some words as filter (like 'language')]` and store logs for checking results using the `logname=FILE` option
 - Run `node <pathTo>\UglifyJS2\tools\ecmaTestProcessor.js [input files] -o [output file]`
