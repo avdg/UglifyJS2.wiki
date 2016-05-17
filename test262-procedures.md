@@ -3,6 +3,7 @@
 
 - Checkout latest test262
 - Checkout latest UglifyJS2
+  - Make sure npm install was being run in the UglifyJS2 directory
 
 Extra tools are on [ecmaTester](https://github.com/avdg/UglifyJS2/tree/ecmaTester) branch.
 
