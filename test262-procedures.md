@@ -24,10 +24,9 @@ Hint: use the `--logname [file]` flag to save the output so there is no need to 
 - Log errors.
 
 # Automized design
-(Work in progress - results may vary)
 
 ```
-testRunner (logging)
+testRunner (logging) (still work in progress)
 | `-- test262Runner
 |   `-- test262MinifierRunner or node or other js engine
 |
