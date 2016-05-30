@@ -26,6 +26,7 @@
 ## Possible improvements
 * Add Uglify.minify to --self builds https://github.com/mishoo/UglifyJS2/issues/67
 * Convert const to var to support older (especially ie) browsers https://github.com/mishoo/UglifyJS2/issues/133
+* Replace multiple occurances of long strings with variables https://twitter.com/mathias/status/734168515310194688
 
 ## ES 6
 * Arrow functions don't have their own arguments/this in their scope (see AST_Lambda.prototype.init_scope_vars definition in libs/scope.js)
