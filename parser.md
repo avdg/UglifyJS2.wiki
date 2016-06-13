@@ -12,13 +12,13 @@ Note that parser definition have access to state S, which can be altered by call
 ### Parsing a file
 
 ```
-                   +--------+     +-----------+
- Parser request => | Parser | <=> | Tokenizer |
-                   |        |     |           |
-                   | Glues  |     | Read code |
-                   | chunks |     | in chunks |
-                   | in ast |     | (tokens)  |
-                   +--------+     +-----------+
+                   +--------+       +-----------+
+ Parser request => | Parser | <===> | Tokenizer |
+                   |        |  API  |           |
+                   | Glues  |       | Read code |
+                   | chunks |       | in chunks |
+                   | in ast |       | (tokens)  |
+                   +--------+       +-----------+
                         ||
            output <======/
 ```
