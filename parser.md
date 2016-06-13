@@ -14,6 +14,10 @@ Note that parser definition have access to state S, which can be altered by call
 ```
                    +--------+     +-----------+
  Parser request => | Parser | <=> | Tokenizer |
+                   |        |     |           |
+                   | Glues  |     | Read code |
+                   | chunks |     | in chunks |
+                   | in ast |     | (tokens)  |
                    +--------+     +-----------+
                         ||
            output <======/
