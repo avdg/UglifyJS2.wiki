@@ -23,6 +23,16 @@ Note that parser definition have access to state S, which can be altered by call
            output <======/
 ```
 
+A tokenizer has a set of rules to parse a file. It always read a file from begin to end.
+
+In some simple programming languages, it might be as simple as long as it sees a letter and stop when it sees a space.
+
+Javascript is a bit more complicated. But it knows what it could be, by simply looking up the meaning of the symbol it is looking at.
+
+Every symbol in javascript has a meaning, telling the tokenizer what it should try to read. Once it has been read, it can wait. The result of what has been read is a token. And that token is ready for the parser to read it.
+
+Once the parser has processed the token. It can instruct the tokenizer to find the next token. Until the tokenizer hits the end of the file.
+
 ### Responsibilities
 
 (Needs further research/documentation)
