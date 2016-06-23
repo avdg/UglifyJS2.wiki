@@ -22,6 +22,7 @@
 * Source maps exceptions filter are done using arrays instead of hash tables (https://github.com/mishoo/UglifyJS2/blob/fe4e9f9d97dcc6594a8fc49e04630aa619ff1866/lib/scope.js#L358 - no benchmarks yet)
 * https://github.com/mishoo/UglifyJS2/issues/511 has some nice test cases to try out
 * https://github.com/mishoo/UglifyJS2/issues/512 requests to optimize `return undefined`
+* `3 * a * 5` could be rewritten as `3 * 5 * a` and also be simplified to `15 * a`
 
 ## Possible improvements
 * Add Uglify.minify to --self builds https://github.com/mishoo/UglifyJS2/issues/67
