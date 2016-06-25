@@ -35,4 +35,4 @@ Once the parser has processed the token. It can instruct the tokenizer to find t
 
 ### Responsibilities
 
-utf-8/utf-16/ucs-2 stream >>=={ Tokenizer }==>> Tokens >>=={ Parser }==> Ast
+`utf-8/utf-16/ucs-2 stream >>=={ Tokenizer }==>> Tokens >>=={ Parser }==> Ast`
