@@ -49,4 +49,5 @@ Once the parser has processed the token. It can instruct the tokenizer to find t
 | expr_op(s)             | (operator expressions)  |                                           |
 | maybe_unary            | unary expression        | Note: and harmony update expression       |
 | expr_atom              | ???                     |                                           |
+| subscripts             | call expression (suffix)|                                           |
 
