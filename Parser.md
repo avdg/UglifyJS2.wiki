@@ -35,4 +35,18 @@ Once the parser has processed the token. It can instruct the tokenizer to find t
 
 ### Responsibilities
 
-`utf-8/utf-16/ucs-2 stream >>=={ Tokenizer }==>> Tokens >>=={ Parser }==> Ast`
+`utf-8/utf-16/ucs-2 stream >>=={ Tokenizer }==>> Tokens >>=={ Parser }==>> Ast`
+
+### Uglify harmony parser vs harmony spec
+
+|         Uglify         |         harmony         |                                           |
+|------------------------|-------------------------|-------------------------------------------|
+| statement              | statement               |                                           |
+| simple_statement       | primary expression      | Note: Uses expression                     |
+| expression             | primary expression      |                                           |
+| maybe_assign           | assignment expression   |                                           |
+| maybe_conditional      | conditional expression  | Note: Chains to multiplicative expression |
+| expr_op(s)             | (operator expressions)  |                                           |
+| maybe_unary            | unary expression        | Note: and harmony update expression       |
+| expr_atom              | ???                     |                                           |
+
