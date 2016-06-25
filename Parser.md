@@ -42,7 +42,7 @@ Once the parser has processed the token. It can instruct the tokenizer to find t
 |         Uglify         |         harmony         |                                           |
 |------------------------|-------------------------|-------------------------------------------|
 | statement              | statement               |                                           |
-| simple_statement       | primary expression      | Note: Uses expression                     |
+| simple_statement       | primary expression      | Note: simple_statement wraps expression   |
 | expression             | primary expression      |                                           |
 | maybe_assign           | assignment expression   |                                           |
 | maybe_conditional      | conditional expression  | Note: Chains to multiplicative expression |
