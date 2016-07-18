@@ -10,13 +10,13 @@ There are 2 types of destructuring:
 
 There are several usages that require the use of _{Symbol}[Many semicolons]{Symbol}_
 
-- **&#39;{&#39;** For **ObjectAssignementPattern** , **ObjectLiteral** , **ObjectBindingPattern**  **and**  **ClassBody**
-- **&#39;[&#39;** For **ArrayAssignmentPattern** , **ArrayLiteral** and **ArrayBindingPattern**
-- **&#39;(&#39;** For **Arguments** and and some statement-like expressions, functions and methods. This includes **FunctionDeclaration** , **GeneratorFunction** , **MethodDefinition** , **GeneratorMethod** , Catch ( **CatchParameter** ). There are also **IfStatement** , ElseIfStatement (actually this is defined as a **IfStatement** tailing an **IfStatement** ), **SwitchStatement** , **ForDeclaration**, **WithStatement**, **WhileStatement** or **DoWhileStatement**.
+- **`{`** For **ObjectAssignementPattern** , **ObjectLiteral** , **ObjectBindingPattern**  **and**  **ClassBody**
+- **`[`** For **ArrayAssignmentPattern** , **ArrayLiteral** and **ArrayBindingPattern**
+- **`(`** For **Arguments** and and some statement-like expressions, functions and methods. This includes **FunctionDeclaration** , **GeneratorFunction** , **MethodDefinition** , **GeneratorMethod** , Catch ( **CatchParameter** ). There are also **IfStatement** , ElseIfStatement (actually this is defined as a **IfStatement** tailing an **IfStatement** ), **SwitchStatement** , **ForDeclaration**, **WithStatement**, **WhileStatement** or **DoWhileStatement**.
 - However, they all have different expectations. So code has to adapt to it.
 - Some might only accept spread in the last parameter (Anything parameter dependent)
-- Arrays tend to allow optional semicolons and spread everywhere as long as the previous rule hasn&#39;t been offended
-- Objects can have property followed by &#39;:&#39;, a lonely identifier, or an identifier with an assignment or even a **ComputedPropertyName** followed by a &#39;:&#39;.
+- Arrays tend to allow optional semicolons and spread everywhere as long as the previous rule hasn't been offended
+- Objects can have property followed by `:`, a lonely identifier, or an identifier with an assignment or even a **ComputedPropertyName** followed by a `:`.
 - **ObjectLiterals** can accept **MethodDefinitions**
 - **CoverParenthesizedExpressionAndArrowParameterList** accepts expressions instead of parameters. While **Arguments** accepts **assignmentExpressions**.
 
@@ -45,7 +45,7 @@ There are several usages that require the use of _{Symbol}[Many semicolons]{Symb
   4. If context is ForStatement parse ForStatement and return (there apply custom rules outside context of this document).
   5. If context is statement-like and not one from above, attempt BindingPattern, parse a single BindingPattern and return the BindingPattern. Expect `)`. Return result.
   6. If context is statement-like but not CatchParameter, attempt BindingList, accept a list containing BindingPattern and add to result. Expect `)`. Return result.
-  7. Throw error if above steps didn&#39;t work out.
+  7. Throw error if above steps didn't work out.
 4. If bracket is [and next token is not] **TODO REVIEW**
   1. An elision is accepted at any position in any quantity.
   2. If context is ArrayLiteral, spread can be accepted as any argument.
