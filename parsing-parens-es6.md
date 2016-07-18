@@ -1,5 +1,5 @@
 # Uglify Implementation status:
-- [NONE]
+- [ ] Separate arrayFunction and parameters parsing
 
 # Examination of the use of destructuring (draft):
 
