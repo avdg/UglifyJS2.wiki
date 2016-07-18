@@ -23,8 +23,8 @@ There are several usages that require the use of _{Symbol}[Many semicolons]{Symb
 ## Procedures to parse a EnclosedList surrounded by `{`, `(` or `[`
 
 - Let opening be a `{`, `[`, `(`
-- Let context be AssignmentPattern, Literal, BindingPattern, BindingList, CoverParenthesizedExpressionAndArrowParameterList or Arguments
-- Let result be an empty array (for now)
+- Let context be `AssignmentPattern`, `Literal`, `BindingPattern`, `BindingList`, `CoverParenthesizedExpressionAndArrowParameterList` or `Arguments`
+- Let `result` be an empty array (for now)
 
 ### Parsing
 
