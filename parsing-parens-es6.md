@@ -23,28 +23,28 @@ There are several usages that require the use of _{Symbol}[Many semicolons]{Symb
 ## Procedures to parse a EnclosedList surrounded by `{`, `(` or `[`
 
 - Let opening be a `{`, `[`, `(`
-- Let context be `AssignmentPattern`, `Literal`, `BindingPattern`, `BindingList`, `CoverParenthesizedExpressionAndArrowParameterList` or `Arguments`
+- Let context be **AssignmentPattern**, **Literal**, **BindingPattern**, **BindingList**, **CoverParenthesizedExpressionAndArrowParameterList** or **Arguments**
 - Let `result` be an empty array (for now)
 
 ### Parsing
 
-1. If next character is a matching closing pair, return (an empty) result
-2. Any array bracket should accept extra elisions
+1. If next character is a matching closing pair, return `result`
+2. Any array bracket should accept extra elisions (**elisions**)
 3. If bracket is `(` and next token is not `)`
-  1. If context is CoverParenthesizedExpressionAndParameter
-    1. If first token is an expand, expect a BindingIdentifier or BindingPattern to be added to result. Return result.
-    2. Otherwise expect an Expression. Add this to result. If elision is found, repeat this step.
-    3. If an elision is found after an expression followed by an expand operator, expect a BindingIdentifier or BindingPattern to be added to result in a expand node. No elision or parameter is allowed after this.
+  1. If context is **CoverParenthesizedExpressionAndParameter**
+    1. If first token is an expand, expect a **BindingIdentifier** or **BindingPattern** to be added to result. Return result.
+    2. Otherwise expect an **Expression**. Add this to result. If **elision** is found, repeat this step.
+    3. If an **elision** is found after an **expression** followed by an expand operator (**punctuator**), expect a **BindingIdentifier** or **BindingPattern** to be added to result in a expand node. No **elision** or parameter (**formalParameter**) is allowed after this.
     4. Expect `)`. Return result.
-  2. If context is Arguments
-    1. If first token is an expand, expect AssignmentExpression, add to result and return result.
-    2. Otherwise expect AssignmentExpression. Add this to results. If elision is found, repeat this step.
-    3. Last parameter is allowed to have an expand operator followed by an AssignmentExpression.
-    4. Expect `)`. Return result.
-  3. If context is IfStatement, Switch, Witch, While or DoWhileStatement, parse Expression and return that Expression.
-  4. If context is ForStatement parse ForStatement and return (there apply custom rules outside context of this document).
-  5. If context is statement-like and not one from above, attempt BindingPattern, parse a single BindingPattern and return the BindingPattern. Expect `)`. Return result.
-  6. If context is statement-like but not CatchParameter, attempt BindingList, accept a list containing BindingPattern and add to result. Expect `)`. Return result.
+  2. If context is **Arguments**
+    1. If first token is an expand, expect **AssignmentExpression**, add to `result` and return `result`.
+    2. Otherwise expect **AssignmentExpression**. Add this to results. If elision is found, repeat this step.
+    3. Last parameter is allowed to have an expand operator(**punctuator**) followed by an **AssignmentExpression**.
+    4. Expect `)`. Return `result`.
+  3. If context is **IfStatement**, **Switch**, **Witch**, **While** or **DoWhileStatement**, parse **Expression** and return that **Expression**.
+  4. If context is **ForStatement** parse **ForStatement** and return (there apply custom rules outside context of this document).
+  5. If context is statement-like and not one from above, attempt **BindingPattern**, parse a single **BindingPattern** and return the **BindingPattern**. Expect `)`. Return `result`.
+  6. If context is statement-like but not **CatchParameter**, attempt **BindingList**, accept a list containing **BindingPattern** and add to `result`. Expect `)`. Return `result`.
   7. Throw error if above steps didn't work out.
 4. If bracket is [and next token is not] **TODO REVIEW**
   1. An elision is accepted at any position in any quantity.
