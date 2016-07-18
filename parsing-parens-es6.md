@@ -20,9 +20,9 @@ There are several usages that require the use of _{Symbol}[Many semicolons]{Symb
 - **ObjectLiterals** can accept **MethodDefinitions**
 - **CoverParenthesizedExpressionAndArrowParameterList** accepts expressions instead of parameters. While **Arguments** accepts **assignmentExpressions**.
 
-## Procedures to parse a EnclosedList surrounded by {, ( or [
+## Procedures to parse a EnclosedList surrounded by `{`, `(` or `[`
 
-- Let opening be a {, [, (
+- Let opening be a `{`, `[`, `(`
 - Let context be AssignmentPattern, Literal, BindingPattern, BindingList, CoverParenthesizedExpressionAndArrowParameterList or Arguments
 - Let result be an empty array (for now)
 
