@@ -1,7 +1,7 @@
 # Uglify Implementation status:
 - [ ] Separate arrayFunction and parameters parsing
 - [ ] Fix https://github.com/mishoo/UglifyJS2/commit/32f76f7ff89592e2dcb8cfa66d3ee1f95ae78d12 (replace destructuring to binding pattern)
-- [ ] Investigate `params_or_seq` parsing for arrowParameter, functions, generators, etc...
+- [ ] Limit use of `params_or_seq` to parsing arrowParameter, redirect to parameters directly for functions, generators, etc...
 
 # Examination of the use of destructuring (draft):
 
