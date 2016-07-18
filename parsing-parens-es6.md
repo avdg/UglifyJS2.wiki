@@ -32,10 +32,10 @@ There are several usages that require the use of _{Symbol}[Many semicolons]{Symb
 2. Any array bracket should accept extra elisions (**elisions**)
 3. If bracket is `(` and next token is not `)`
   1. If context is **CoverParenthesizedExpressionAndParameter**
-    1. If first token is an expand, expect a **BindingIdentifier** or **BindingPattern** to be added to result. Return result.
+    1. If first token is an expand, expect a **BindingIdentifier** or **BindingPattern** to be added to result. Return `result`.
     2. Otherwise expect an **Expression**. Add this to result. If **elision** is found, repeat this step.
     3. If an **elision** is found after an **expression** followed by an expand operator (**punctuator**), expect a **BindingIdentifier** or **BindingPattern** to be added to result in a expand node. No **elision** or parameter (**formalParameter**) is allowed after this.
-    4. Expect `)`. Return result.
+    4. Expect `)`. Return `result`.
   2. If context is **Arguments**
     1. If first token is an expand, expect **AssignmentExpression**, add to `result` and return `result`.
     2. Otherwise expect **AssignmentExpression**. Add this to results. If elision is found, repeat this step.
@@ -47,17 +47,17 @@ There are several usages that require the use of _{Symbol}[Many semicolons]{Symb
   6. If context is statement-like but not **CatchParameter**, attempt **BindingList**, accept a list containing **BindingPattern** and add to `result`. Expect `)`. Return `result`.
   7. Throw error if above steps didn't work out.
 4. If bracket is [and next token is not] **TODO REVIEW**
-  1. An elision is accepted at any position in any quantity.
-  2. If context is ArrayLiteral, spread can be accepted as any argument.
-  3. If context is not ArrayLiteral, spread must be the last argument.
+  1. An **elision** is accepted at any position in any quantity.
+  2. If context is **ArrayLiteral**, spread (**punctuator**) can be accepted as any argument.
+  3. If context is not **ArrayLiteral**, spread (**punctuator**) must be the last argument.
   4. Parsing of spread depends on context:
-    1. Spread must be BindingPattern or BindingIdentifier if context is BindingPattern or BindingList.
-    2. Spread must be LeftHandsideExpression (DestructuringAssignmentTarget) if context is AssignmentPattern.
-  5. If a spread expand is found (within constrains of above rules), add to result, if spread may only occur at the end, go to last step, otherwise, go to the first step.
+    1. Spread must be **BindingPattern** or **BindingIdentifier** if context is **BindingPattern** or **BindingList**.
+    2. Spread must be **LeftHandsideExpression** (**DestructuringAssignmentTarget**) if context is **AssignmentPattern**.
+  5. If a spread expand (**punctuator**) is found (within constraints of above rules), add to `result`, if spread may only occur at the end, go to last step, otherwise, go to the first step.
   6. Depending on context, every element may accept and add to result: **TODO this is wrong**
     1. In context BindingPattern or BindingList: BindingList.
     2. In context AssignmentPattern: AssignmentElement.
-  7. Expect `)`. Return result.
+  7. Expect `)`. Return `result`.
 5. If bracket is { and next token is not } **TODO finish – lacks getters and setters**
   1. If context is ObjectLiteral or classBody, it is allowed to have MethodDefinition as property
   2. A classBody may have the word `static` followed by a MethodDefinition
