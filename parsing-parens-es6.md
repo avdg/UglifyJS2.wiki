@@ -12,7 +12,7 @@ There are several usages that require the use of _{Symbol}[Many semicolons]{Symb
 
 - **&#39;{&#39;** For **ObjectAssignementPattern** , **ObjectLiteral** , **ObjectBindingPattern**  **and**  **ClassBody**
 - **&#39;[&#39;** For **ArrayAssignmentPattern** , **ArrayLiteral** and **ArrayBindingPattern**
-- **&#39;(&#39;** For **Arguments** and and some statement-like expressions, functions and methods. This includes **FunctionDeclaration** , **GeneratorFunction** , **MethodDefinition** , **GeneratorMethod** , Catch ( **CatchParameter** ). There are also **IfStatement** , ElseIfStatement (actually this is defined as a **IfStatement** tailing an **IfStatement** ), **SwitchStatement** , **ForDeclaration,**** WithStatement, WhileStatement **or** DoWhileStatement**.
+- **&#39;(&#39;** For **Arguments** and and some statement-like expressions, functions and methods. This includes **FunctionDeclaration** , **GeneratorFunction** , **MethodDefinition** , **GeneratorMethod** , Catch ( **CatchParameter** ). There are also **IfStatement** , ElseIfStatement (actually this is defined as a **IfStatement** tailing an **IfStatement** ), **SwitchStatement** , **ForDeclaration**, **WithStatement**, **WhileStatement** or **DoWhileStatement**.
 - However, they all have different expectations. So code has to adapt to it.
 - Some might only accept spread in the last parameter (Anything parameter dependent)
 - Arrays tend to allow optional semicolons and spread everywhere as long as the previous rule hasn&#39;t been offended
