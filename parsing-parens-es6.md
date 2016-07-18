@@ -1,5 +1,6 @@
 # Uglify Implementation status:
 - [ ] Separate arrayFunction and parameters parsing
+- [ ] Fix https://github.com/mishoo/UglifyJS2/commit/32f76f7ff89592e2dcb8cfa66d3ee1f95ae78d12
 
 # Examination of the use of destructuring (draft):
 
