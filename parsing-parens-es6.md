@@ -1,3 +1,6 @@
+# Uglify Implementation status:
+- [NONE]
+
 # Examination of the use of destructuring (draft):
 
 There are 2 types of destructuring:
