@@ -11,7 +11,9 @@
 
 Assignment pattern:
 ```js
-var [{foo: test}] = [{foo: "test123"}]; console.log(test); // Create variable test, assign from foo in object from the first element in an array
+// Create variable test, assign from foo in object from the first element in an array
+var [{foo: test}] = [{foo: "test123"}];
+console.log(test);
 ```
 Binding element:
 ```js
