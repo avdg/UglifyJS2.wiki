@@ -3,8 +3,17 @@
 - [ ] Fix https://github.com/mishoo/UglifyJS2/commit/32f76f7ff89592e2dcb8cfa66d3ee1f95ae78d12 (replace destructuring to binding pattern)
 - [ ] Limit use of `params_or_seq` to parsing arrowParameter, redirect to parameters directly for functions, generators, etc...
 
-# Examination of the use of destructuring (draft):
+# Examination of the use of destructuring:
 
+## Examples
+
+### Assignment pattern (destructuring), binding element, structural literals
+
+- Assignment pattern: `var [{foo: test}] = [{foo: "test123"}]; console.log(test); // Create variable test, assign from foo in object from the first element in an array`
+- Binding element: `var foo = function([a, b, c]){ return a + b + c}; foo([1, 2, 3]);`
+- Structural literal (objects, array): `var foo = [1, 2, {value: 3}];`
+
+## Spec (draft)
 There are 2 types of destructuring:
 
 - **LeftHandSideExpression** (also used as parameters in **Arguments** ) **(AssignmentPattern)**
