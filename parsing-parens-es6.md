@@ -17,11 +17,29 @@ console.log(test);
 ```
 Binding element:
 ```js
-var foo = function([a, b, c]){ return a + b + c}; foo([1, 2, 3]);
+var foo = function([a, b, c]){
+    return a + b + c
+};
+foo([1, 2, 3]);
 ```
 Structural literal (objects, array):
 ```js
 var foo = [1, 2, {value: 3}];
+```
+
+### Destructuring vs binding
+
+Assignment in pattern
+```
+// Yes, allowed in destructuring
+{a = 9} = {}; // a is simply 9
+
+// Yes, allowed in parameters
+var foo = function({a = 9} = {}) {
+    console.log(a);
+}
+foo({a: 3}); // 3
+foo(123, {a: 3}) // 9
 ```
 
 ## Spec (draft)
