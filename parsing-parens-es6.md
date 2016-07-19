@@ -9,9 +9,18 @@
 
 ### Assignment pattern (destructuring), binding element, structural literals
 
-- Assignment pattern: `var [{foo: test}] = [{foo: "test123"}]; console.log(test); // Create variable test, assign from foo in object from the first element in an array`
-- Binding element: `var foo = function([a, b, c]){ return a + b + c}; foo([1, 2, 3]);`
-- Structural literal (objects, array): `var foo = [1, 2, {value: 3}];`
+Assignment pattern:
+```js
+var [{foo: test}] = [{foo: "test123"}]; console.log(test); // Create variable test, assign from foo in object from the first element in an array
+```
+Binding element:
+```js
+var foo = function([a, b, c]){ return a + b + c}; foo([1, 2, 3]);
+```
+Structural literal (objects, array):
+```js
+var foo = [1, 2, {value: 3}];
+```
 
 ## Spec (draft)
 There are 2 types of destructuring:
