@@ -30,7 +30,7 @@ var foo = [1, 2, {value: 3}];
 ### Destructuring vs binding
 
 Assignment in pattern
-```
+```js
 // Yes, allowed in destructuring
 {a = 9} = {}; // a is simply 9
 
