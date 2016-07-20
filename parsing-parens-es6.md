@@ -42,6 +42,22 @@ foo({a: 3}); // 3
 foo(123, {a: 3}) // 9
 ```
 
+Properties in object pattern
+```js
+// Allowed syntax in destructuring
+{a} = {undefined};
+// assignmentElement -> leftHandSideExpression -> NewExpression -> MemberExpression -> PrimaryExpression -> RegularExpressionLiteral
+// Oddly not supported in browsers?
+{a: /* assignmentElement, which is a leftHandSideExpression is accepted */ /foo/} = undefined;
+
+// Allowed syntax in parameters
+var foo = function({a}) {
+    return a;
+}
+foo({a: 1}); // 1
+foo(); // Uncaught TypeError: Cannot match against 'undefined' or 'null'.
+```
+
 ## Spec (draft)
 There are 2 types of destructuring:
 
