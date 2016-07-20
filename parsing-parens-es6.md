@@ -48,6 +48,7 @@ Properties in object pattern **(different!)**
 {a} = {undefined};
 // assignmentElement -> leftHandSideExpression -> NewExpression -> MemberExpression -> PrimaryExpression -> RegularExpressionLiteral
 // Oddly not supported in browsers?
+// Ah... https://tc39.github.io/ecma262/#sec-static-semantics-static-semantics-contains
 {a: /* assignmentElement, which is a leftHandSideExpression is accepted */ /foo/} = undefined;
 
 // Allowed syntax in parameters
