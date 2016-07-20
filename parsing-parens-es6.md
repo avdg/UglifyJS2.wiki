@@ -56,6 +56,12 @@ var foo = function({a}) {
 }
 foo({a: 1}); // 1
 foo(); // Uncaught TypeError: Cannot match against 'undefined' or 'null'.
+
+var bar = function({a: /* must be BindingElement */ a}) {
+    console.log(a);
+}
+bar({a: 3}); // 3
+bar(); // Uncaught TypeError: Cannot match against 'undefined' or 'null'.
 ```
 
 ## Spec (draft)
