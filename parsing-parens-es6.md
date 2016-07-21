@@ -49,7 +49,7 @@ foo({a: 3}); // 3
 foo(123, {a: 3}) // 9
 ```
 
-Properties in object pattern **(different!)**
+Properties in object pattern (different?)
 ```js
 // Allowed syntax in destructuring
 {a} = {undefined};
