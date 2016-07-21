@@ -26,6 +26,13 @@ Structural literal (objects, array):
 ```js
 var foo = [1, 2, {value: 3}];
 ```
+Structural literal as call arguments (same as above but in a parameter to call a function)
+```js
+var foo = function() {
+    console.log(arguments);
+}
+foo([1, 2, {value: 3}]);
+```
 
 ### Destructuring vs binding
 
