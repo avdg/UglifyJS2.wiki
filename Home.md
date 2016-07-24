@@ -1,5 +1,10 @@
  Welcome to the UglifyJS2 wiki!
 
+## Uglify editor
+* My own https://avdg.github.io/uglify.html
+* Great ast explorere http://astexplorer.net/
+* Mishoo's editor http://lisperator.net/uglifyjs/#demo
+
 ## Procedures
 * [Test262 logging](test262-procedures)
 
