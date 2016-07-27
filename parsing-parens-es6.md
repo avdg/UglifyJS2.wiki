@@ -72,7 +72,7 @@ bar({a: 3}); // 3
 bar(); // Uncaught TypeError: Cannot match against 'undefined' or 'null'.
 ```
 
-Edit: the current conclusion I have (which I still hold as hypotheses) is that the structure is the same, with exception of the expected nested structure. BindingElements expects BindingElements as being nested, while destructuring accepts a restricted set of assignElement (although not clearly defined in the tokenizer rules) allowing objects to have properties (which I also didn't test).
+**Edit**: the current conclusion I have (which I still hold as hypotheses) is that the structure is the same, with exception of the expected nested structure. BindingElements expects BindingElements as being nested, while destructuring accepts a restricted set of assignElement (although not clearly defined in the tokenizer rules) allowing objects to have properties (which I also didn't test).
 
 ## Spec (draft)
 There are 2 types of destructuring:
