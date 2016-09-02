@@ -3,6 +3,7 @@
 - Throw UglifyJS through http://jscc.info/
 - Throw UglifyJS through flame charts for long tests
 - Have bench suits for known hard problems
+- Fix mishoo/UglifyJS2#1234
 
 ## Bugs
 - https://github.com/mishoo/UglifyJS2/issues/664
