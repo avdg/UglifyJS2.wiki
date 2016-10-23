@@ -1,0 +1,6 @@
+Scope of variables in an ast is figured out when calling `figure_out_scope` on the ast.
+
+While walking over the tree, the scope resolver has 2 main states:
+
+- Global state, which also keeps track of the active node in current scope stack.
+- State stored in ast node
