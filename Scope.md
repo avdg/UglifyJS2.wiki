@@ -4,3 +4,10 @@ While walking over the tree, the scope resolver has 2 main states:
 
 - Global state, which also keeps track of the active node in current scope stack.
 - State stored in ast node
+
+## figure_out_scope internals
+
+Scope handling:
+
+`scope` stores current block scope
+`defun` stores current function scope
