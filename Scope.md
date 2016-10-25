@@ -21,3 +21,6 @@ Pass 1:
 - Every declared variable will be registered
 - Labels will be tracked
 - Every symbol will be given a reference to its current scope
+
+Pass 2:
+- Because pass 1 registered all declared variables, globals will be detected by this pass
