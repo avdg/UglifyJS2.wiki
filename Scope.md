@@ -9,5 +9,6 @@ While walking over the tree, the scope resolver has 2 main states:
 
 Scope handling:
 
-- `scope` stores current block scope
-- `defun` stores current function scope
+- `scope`: stores current block scope
+- `defun`: stores current function scope
+- `nesting`: nesting level, increases by every scope it enters, lowers by every scope it leaves
