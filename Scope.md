@@ -12,3 +12,5 @@ Scope handling:
 - `scope`: stores current block scope
 - `defun`: stores current function scope
 - `nesting`: nesting level, increases by every scope it enters, lowers by every scope it leaves
+
+- `labels`: stores all used labels
