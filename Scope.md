@@ -14,3 +14,7 @@ Scope handling:
 - `nesting`: nesting level, increases by every scope it enters, lowers by every scope it leaves
 
 - `labels`: stores all used labels
+
+Pass 1:
+- Every scope influencing node will update the scope, this means functions will increase defun lvls, block scoping will increase scoping
+- Every declared variable will be registered
