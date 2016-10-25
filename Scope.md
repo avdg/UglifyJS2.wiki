@@ -18,3 +18,4 @@ Scope handling:
 Pass 1:
 - Every scope influencing node will update the scope, this means functions will increase defun lvls, block scoping will increase scoping
 - Every declared variable will be registered
+- Labels will be tracked
