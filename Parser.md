@@ -53,7 +53,7 @@ Once the parser has processed the token. It can instruct the tokenizer to find t
 
 ### Tokens
 
-See file:///C:/Users/antho/Documents/GitHub/avdg.github.com/ecmascript.html
+See https://avdg.github.io/ecmascript.html
 
 Some references on the naming of stuff:
 - PrimaryExpression: a literal like "string", a number (123, 0x123, 0123, 0b1010011)
