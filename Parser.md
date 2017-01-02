@@ -59,3 +59,5 @@ Some references on the naming of stuff:
 - PrimaryExpression: a literal like "string", a number (123, 0x123, 0123, 0b1010011)
 - AssignmentExpression: Something like `foo = 123 + 345`, but `123 + 345` is an assignmentExpression too (after a lefthandside expression with a `=`).
 - Statement: everything that can be followed by a `;` or involves block statements which aren't functions/classes/modules.
+- UpdateExpression have ++ an -- before or after a lefthandside expression or unary expression.
+- UnaryExpression can be an updateExpression or contain `delete` `void` `typeof` `+` `-` `~` `!` followed by an unary expression (and thus compared with updateExpression, can have some sort of 'recursion')
