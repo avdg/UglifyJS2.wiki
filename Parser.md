@@ -51,3 +51,11 @@ Once the parser has processed the token. It can instruct the tokenizer to find t
 | expr_atom              | ???                     |                                           |
 | subscripts             | call expression (suffix)|                                           |
 
+### Tokens
+
+See file:///C:/Users/antho/Documents/GitHub/avdg.github.com/ecmascript.html
+
+Some references on the naming of stuff:
+- PrimaryExpression: a literal like "string", a number (123, 0x123, 0123, 0b1010011)
+- AssignmentExpression: Something like `foo = 123 + 345`, but `123 + 345` is an assignmentExpression too (after a lefthandside expression with a `=`).
+- Statement: everything that can be followed by a `;` or involves block statements which aren't functions/classes/modules.
