@@ -21,3 +21,6 @@
 * [Test262 5.1 progress status](test262-5.1)
 * [Test262 6 progress status](test262-6)
 * [Other stuff](other-stuff)
+
+## External stuff
+* https://www.facebook.com/hnbot/posts/1243771555678123
