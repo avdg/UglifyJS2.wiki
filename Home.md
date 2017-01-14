@@ -23,4 +23,4 @@
 * [Other stuff](other-stuff)
 
 ## External stuff
-* https://www.facebook.com/hnbot/posts/1243771555678123
+* https://docs.google.com/presentation/d/1wiiZeRQp8-sXDB9xXBUAGbaQaWJC84M5RNxRyQuTmhk/preview?slide=id.p
